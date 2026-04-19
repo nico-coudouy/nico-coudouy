@@ -1,74 +1,67 @@
 # Hi, I'm Nico 👋
 
-🎥 Technical Operations Specialist with 10+ years in live production & broadcast environments  
-💻 Currently transitioning into Software Development  
-🐍 Building projects with Python, PostgreSQL & Docker  
-📍 Based in Argentina | Open to remote opportunities  
+💻 **Frontend Developer** · React + TypeScript · shipping production apps
+🎥 12+ years in broadcast & live production environments
+🎓 Higher Technical Degree in Programming — Teclab (expected 2027)
+📍 Mar del Plata, Argentina — open to remote opportunities (LATAM · Global)
 
 ---
 
 ## 🚀 About Me
 
-My background is in high-pressure live technical environments, where precision, systems thinking and problem-solving are critical.
+I build and ship production-ready web applications in **React + TypeScript** for real clients, while working full-time as a broadcast technical operator at Canal 8.
 
-Now I'm applying that same mindset to software development — focusing on:
-- Process optimization
-- Automation
-- Data handling
-- Backend fundamentals
+My background combines:
+- **9+ years** operating mission-critical live broadcast systems at Canal 8
+- **3 years** in database operations and analytics (PostgreSQL, KPI reporting)
+- **Ongoing delivery** of modern React apps deployed on Vercel for client projects
 
-I don’t just learn theory — I build and ship small, functional projects consistently.
+High-pressure live environments shaped how I approach software: **reliability, clarity, and systems thinking first.** I don't just learn theory — I build and ship functional projects for real users.
 
 ---
 
 ## 🛠 Tech Stack
 
-- Python
-- PostgreSQL
-- SQL
-- Docker
-- Git & GitHub
-- Basic Linux CLI
-
-Currently learning:
-- Backend development patterns
-- APIs
-- Clean code practices
+**Frontend:** React · TypeScript · Vite · Tailwind CSS · Framer Motion
+**Backend & APIs:** Node.js · Next.js · Supabase · REST APIs · AI APIs (Gemini, Groq)
+**Databases:** PostgreSQL · SQL
+**DevOps & Tools:** Git · GitHub · Vercel · Docker · Linux
+**Broadcast & Streaming:** OBS · WebSocket · OSC · HLS streaming · live rundown systems
 
 ---
 
 ## 📂 Featured Projects
 
-### 🔹 Expense Tracker (Python + PostgreSQL)
-A simple CLI application to manage personal expenses using a relational database.
+### 🔹 [Florencia Ferraro — Real Estate Platform](https://www.florenciaferraro.com.ar)
+Production website for a real estate business in Mar del Plata. Custom design, listings, and contact flow.
+`React` · `TypeScript` · `Tailwind CSS` · `Vercel`
 
-- CRUD operations
-- Data persistence
-- Input validation
-- Structured project organization
+### 🔹 [Personal Portfolio · AI Chat Assistant](https://mylandingpage-one.vercel.app)
+Personal landing page featuring an integrated AI chat assistant that answers questions about my services using LLM APIs.
+`React` · `TypeScript` · `Vite` · `Framer Motion` · `Gemini/Groq APIs`
 
----
+### 🔹 Bot Pilot — AI Automation Service
+Automation platform for Instagram and Facebook Messenger using ManyChat plus generative AI APIs. Active clients in real estate and local SMEs.
+`ManyChat` · `React` · `AI APIs`
 
-### 🔹 Automation Scripts
-Small Python scripts to automate repetitive tasks and optimize workflows.
-
----
-
-(More projects coming soon – I’m actively building.)
-
----
-
-## 🎯 Current Goal
-
-Build solid backend foundations and secure a remote entry-level role in tech (Data / Backend / Technical Support / Junior Dev).
+### 🔹 OnTime — Broadcast Rundown System (internal proposal)
+Technical evaluation and implementation proposal authored at Canal 8 to replace proprietary live-rundown systems (iNews, Octopus) with an open-source alternative — projected savings of **USD 15–20K/year**.
+`Technical writing` · `Systems evaluation` · `Implementation planning`
 
 ---
 
-## 📫 Connect With Me
+## 🎯 Current Focus
 
-LinkedIn: www.linkedin.com/in/nicocoudouy  
-Email: nicocoudouy@gmail.com
+Shipping more production projects, sharpening React patterns, and securing a **remote Frontend / Full-stack role** (LATAM or global).
 
 ---
 
-> “From live broadcast systems to backend systems — same logic, different tools.”
+## 📫 Let's Connect
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/nicocoudouy)
+- 📧 nicocoudouy@gmail.com
+- 🌐 [Portfolio](https://mylandingpage-one.vercel.app)
+
+---
+
+> *"From live broadcast systems to web systems — same logic, different tools."*
